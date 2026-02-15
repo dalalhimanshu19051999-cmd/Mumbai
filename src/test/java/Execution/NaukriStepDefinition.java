@@ -101,6 +101,7 @@ public class NaukriStepDefinition
 	public void UserclicksonSavebutton() throws InterruptedException
 	{
 		NP.ClickSaveButton();
+		Thread.sleep(2000);
 	}
 	
 	@Then("Verify that user should get Resume Headline Success message")
