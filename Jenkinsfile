@@ -8,7 +8,7 @@ pipeline
         {
             steps 
             {
-                git 'https://github.com/himanshud0190-cmd/Profile-02.git'
+                git 'https://github.com/dalalhimanshu19051999-cmd/Mumbai'
             }
         }
         stage('Executing Maven Project on Firefox Browser')
